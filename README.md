@@ -1,4 +1,4 @@
-# PANIS 3D MENU - Versión Final
+#3D MENU - Versión Final
 
 ## Descripción
 Carta digital profesional para la cafetería PANIS, con visualización tridimensional de postres y experiencia de Realidad Aumentada (AR) utilizando Google Model Viewer.
